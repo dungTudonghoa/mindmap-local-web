@@ -1,6 +1,6 @@
 /* Generated release: scripts/build-sw.mjs replaces cache markers. No third-party requests. */
-const CACHE_NAME = 'mindmap-local-05f658727bec2e15';
-const PRECACHE = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./assets/index-DmtFwGw-.js","./assets/index-CplZQ8oJ.css"];
+const CACHE_NAME = 'mindmap-local-ffaa8c4086479575';
+const PRECACHE = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./assets/index-BlomLrcs.js","./assets/index-EdYLbM0M.css"];
 const ROOT = self.registration.scope;
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
